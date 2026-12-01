@@ -1,0 +1,9 @@
+aguilar.natalia.finalproject.app-main-0 C:\Users\nagui\StudioProjects\finalproject\android\app\src\main\res
+aguilar.natalia.finalproject.app-release-1 C:\Users\nagui\StudioProjects\finalproject\android\app\src\release\res
+aguilar.natalia.finalproject.app-google-services-2 C:\Users\nagui\StudioProjects\finalproject\build\app\generated\res\google-services\release
+aguilar.natalia.finalproject.app-pngs-3 C:\Users\nagui\StudioProjects\finalproject\build\app\generated\res\pngs\release
+aguilar.natalia.finalproject.app-updated_navigation_xml-4 C:\Users\nagui\StudioProjects\finalproject\build\app\generated\updated_navigation_xml\release
+aguilar.natalia.finalproject.app-packageReleaseResources-5 C:\Users\nagui\StudioProjects\finalproject\build\app\intermediates\incremental\release\packageReleaseResources\merged.dir
+aguilar.natalia.finalproject.app-packageReleaseResources-6 C:\Users\nagui\StudioProjects\finalproject\build\app\intermediates\incremental\release\packageReleaseResources\stripped.dir
+aguilar.natalia.finalproject.app-merged-not-compiled-resources-7 C:\Users\nagui\StudioProjects\finalproject\build\app\intermediates\merged-not-compiled-resources\release
+aguilar.natalia.finalproject.app-release-8 C:\Users\nagui\StudioProjects\finalproject\build\app\intermediates\merged_res\release\mergeReleaseResources

@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "916411936180",
+    "project_id": "finalproject-f0968",
+    "storage_bucket": "finalproject-f0968.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:916411936180:android:7bfff3822c0a06fce756e1",
+        "android_client_info": {
+          "package_name": "aguilar.natalia.finalproject"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCmzZfUex1IeKRLnvAc7wl2bw4VKbR-n9A"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

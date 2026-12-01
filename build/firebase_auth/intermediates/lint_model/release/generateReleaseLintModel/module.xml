@@ -1,0 +1,27 @@
+<lint-module
+    format="1"
+    dir="C:\Users\nagui\AppData\Local\Pub\Cache\hosted\pub.dev\firebase_auth-7.1.0\android"
+    name=":firebase_auth"
+    type="LIBRARY"
+    maven="io.flutter.plugins.firebase.auth:firebase_auth:1.0-SNAPSHOT"
+    agpVersion="9.1.0"
+    buildFolder="C:\Users\nagui\StudioProjects\finalproject\build\firebase_auth"
+    bootClassPath="C:\Users\nagui\AppData\Local\Android\sdk\platforms\android-34\android.jar;C:\Users\nagui\AppData\Local\Android\sdk\build-tools\36.0.0\core-lambda-stubs.jar"
+    javaSourceLevel="17"
+    compileTarget="android-34"
+    neverShrinking="true"
+    highlightGradualR8Api="false">
+  <lintOptions
+      disable="InvalidPackage"
+      abortOnError="true"
+      absolutePaths="true"
+      checkReleaseBuilds="true"
+      explainIssues="true">
+    <severities>
+      <severity
+        id="InvalidPackage"
+        severity="IGNORE" />
+    </severities>
+  </lintOptions>
+  <variant name="release"/>
+</lint-module>

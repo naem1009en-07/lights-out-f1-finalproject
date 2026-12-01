@@ -1,0 +1,37 @@
+<variant
+    name="release"
+    package="aguilar.natalia.finalproject"
+    minSdkVersion="24"
+    targetSdkVersion="36.0"
+    shrinking="true"
+    mergedManifest="C:\Users\nagui\StudioProjects\finalproject\build\app\intermediates\merged_manifest\release\outputReleaseAppLinkSettings\AndroidManifest.xml"
+    proguardFiles="C:\Users\nagui\StudioProjects\finalproject\build\app\intermediates\default_proguard_files\global\proguard-android-optimize.txt-9.1.0;C:\Users\nagui\flutter_windows_3.47.2-stable\flutter\packages\flutter_tools\gradle\flutter_proguard_rules.pro"
+    partialResultsDir="C:\Users\nagui\StudioProjects\finalproject\build\app\intermediates\lint_vital_partial_results\release\lintVitalAnalyzeRelease\out"
+    desugaredMethodsFiles="C:\Users\nagui\.gradle\caches\9.3.1\transforms\68f66df6dda9b54a8eeb327e9b869d98\workspace\transformed\D8BackportedDesugaredMethods.txt">
+  <buildFeatures/>
+  <sourceProviders>
+    <sourceProvider
+        manifests="src\main\AndroidManifest.xml"
+        javaDirectories="src\main\java;src\release\java;src\main\kotlin;src\release\kotlin"
+        resDirectories="src\main\res;src\release\res"
+        assetsDirectories="src\main\assets;src\release\assets"
+        keepRulesDirectories="src\main\keepRules;src\release\keepRules"/>
+  </sourceProviders>
+  <testSourceProviders>
+  </testSourceProviders>
+  <testFixturesSourceProviders>
+  </testFixturesSourceProviders>
+  <manifestPlaceholders>
+    <placeholder
+        name="applicationName"
+        value="android.app.Application" />
+  </manifestPlaceholders>
+  <artifact
+      classOutputs="C:\Users\nagui\StudioProjects\finalproject\build\app\intermediates\javac\release\compileReleaseJavaWithJavac\classes;C:\Users\nagui\StudioProjects\finalproject\build\app\tmp\kotlin-classes\release;C:\Users\nagui\StudioProjects\finalproject\build\app\kotlinToolingMetadata;C:\Users\nagui\StudioProjects\finalproject\build\app\intermediates\compile_r_class_jar\release\generateReleaseRFile\R.jar"
+      type="MAIN"
+      applicationId="aguilar.natalia.finalproject"
+      generatedSourceFolders="C:\Users\nagui\StudioProjects\finalproject\build\app\generated\ap_generated_sources\release\out"
+      generatedResourceFolders="C:\Users\nagui\StudioProjects\finalproject\build\app\generated\res\google-services\release"
+      desugaredMethodsFiles="C:\Users\nagui\.gradle\caches\9.3.1\transforms\68f66df6dda9b54a8eeb327e9b869d98\workspace\transformed\D8BackportedDesugaredMethods.txt">
+  </artifact>
+</variant>

@@ -1,0 +1,8 @@
+io.flutter.plugins.firebase.core.firebase_core-main-0 C:\Users\nagui\AppData\Local\Pub\Cache\hosted\pub.dev\firebase_core-5.2.0\android\src\main\res
+io.flutter.plugins.firebase.core.firebase_core-release-1 C:\Users\nagui\AppData\Local\Pub\Cache\hosted\pub.dev\firebase_core-5.2.0\android\src\release\res
+io.flutter.plugins.firebase.core.firebase_core-pngs-2 C:\Users\nagui\StudioProjects\finalproject\build\firebase_core\generated\res\pngs\release
+io.flutter.plugins.firebase.core.firebase_core-updated_navigation_xml-3 C:\Users\nagui\StudioProjects\finalproject\build\firebase_core\generated\updated_navigation_xml\release
+io.flutter.plugins.firebase.core.firebase_core-mergeReleaseResources-4 C:\Users\nagui\StudioProjects\finalproject\build\firebase_core\intermediates\incremental\release\mergeReleaseResources\merged.dir
+io.flutter.plugins.firebase.core.firebase_core-mergeReleaseResources-5 C:\Users\nagui\StudioProjects\finalproject\build\firebase_core\intermediates\incremental\release\mergeReleaseResources\stripped.dir
+io.flutter.plugins.firebase.core.firebase_core-release-6 C:\Users\nagui\StudioProjects\finalproject\build\firebase_core\intermediates\merged_res\release\mergeReleaseResources
+io.flutter.plugins.firebase.core.firebase_core-release-7 C:\Users\nagui\StudioProjects\finalproject\build\firebase_core\intermediates\packaged_res\release\packageReleaseResources
